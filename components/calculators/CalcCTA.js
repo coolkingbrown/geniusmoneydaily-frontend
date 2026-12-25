@@ -12,7 +12,7 @@ export default function CalcCTA({ href, label, internal = false, variant = "prim
 
   if (internal) {
     return (
-      <Link href={href} className={className}>
+      <Link href={href} data-cta="" className={className}>
         <span>{label}</span>
         <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
       </Link>
@@ -20,7 +20,7 @@ export default function CalcCTA({ href, label, internal = false, variant = "prim
   }
 
   return (
-    <a href={href} target="_blank" rel="noopener sponsored" className={className}>
+    <a href={href} target="_blank" rel="noopener sponsored" data-cta="" className={className}>
       <span>{label}</span>
       <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
     </a>
