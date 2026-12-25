@@ -100,7 +100,7 @@
   margin-bottom: 0.5rem;
 }
 
-.article-body a {
+.article-body a:where(:not([data-cta])) {
   color: var(--color-teal);
   font-weight: 600;
   text-decoration: underline;
