@@ -116,7 +116,7 @@ export default function HomeUpgradeCalculator({ initialValues = {} }) {
 
       <CalcCTA
         href={buildMoneyAidLink(OFFER_SLUGS.HOME_ADVISOR, TOOL_SLUG)}
-        label="Compare Local Contractor Rates & Incentives →"
+        label="Compare Local Contractor Rates & Incentives"
       />
     </div>
   );

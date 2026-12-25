@@ -231,7 +231,7 @@ export default function BudgetCalculator({ initialValues = {} }) {
 
               <CalcCTA
                 href={`/tools/personal-loan-calculator?amount=${loanAmount}`}
-                label="Compare Personal Loan Options →"
+                label="Compare Personal Loan Options"
                 internal
               />
             </div>

@@ -50,7 +50,7 @@ export default function AutoInsuranceCalculator({ initialValues = {} }) {
 
       <CalcCTA
         href={buildMoneyAidLink(OFFER_SLUGS.SAFE_BET_AUTO, TOOL_SLUG)}
-        label="Compare Matched Auto Quotes →"
+        label="Compare Matched Auto Quotes"
       />
     </div>
   );

@@ -78,7 +78,7 @@ export default function CreditCardPayoffCalculator({ initialValues = {}, article
       <div className="flex flex-col sm:flex-row gap-3">
         <CalcCTA
           href={buildPhonexaLink(contextLabel, "primary")}
-          label="Lower My Credit Card APR →"
+          label="Lower My Credit Card APR"
         />
         {showDebtReliefCta && (
           <CalcCTA

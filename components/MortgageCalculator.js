@@ -83,7 +83,7 @@ export default function MortgageCalculator({ initialValues = {} }) {
         )}
       </div>
 
-      <CalcCTA href="/signup" label="Get Matched With a Refinance Lender →" internal />
+      <CalcCTA href="/signup" label="Get Matched With a Refinance Lender" internal />
     </div>
   );
 }

@@ -45,7 +45,7 @@ export default function PersonalLoanCalculator({ initialValues = {} }) {
 
       <CalcCTA
         href={buildMoneyAidLink(OFFER_SLUGS.SAFE_BET_LOANS, TOOL_SLUG)}
-        label="See Pre-Qualified Loan Offers →"
+        label="See Pre-Qualified Loan Offers"
       />
     </div>
   );

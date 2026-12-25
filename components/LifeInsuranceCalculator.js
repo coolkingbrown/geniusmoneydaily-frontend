@@ -48,7 +48,7 @@ export default function LifeInsuranceCalculator({ initialValues = {} }) {
 
       <CalcCTA
         href={buildMoneyAidLink(OFFER_SLUGS.SAFE_BET_LIFE, TOOL_SLUG)}
-        label="Calculate Life Insurance Rates →"
+        label="Calculate Life Insurance Rates"
       />
     </div>
   );
